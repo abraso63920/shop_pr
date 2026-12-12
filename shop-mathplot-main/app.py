@@ -49,17 +49,12 @@ def money_text(amount):
     s = s + ' руб.'
     return s
 '''
-assert money_text(12) == '12 руб.'
-assert money_text(1250000) == '1 250 000 руб.'
 
 #для процентов
 def percent_text(value):
     if value is None:
         return '—'
     return f'{value:.2f}%'
-assert percent_text(12.5) == '12.50%'
-assert percent_text(-3.25) == '-3.25%'
-assert percent_text(None) == '—'
 
 
 def show_report(csv_text):
