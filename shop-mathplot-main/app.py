@@ -30,25 +30,6 @@ profits = []
 #для рублей
 def money_text(amount):
     return f'{amount:,}'.replace(',',' ') + ' руб.'
-'''
-def money_text(amount):
-    l = []
-    c = 0
-    s = ''
-    while amount > 0:
-        l.append(amount % 10)
-        amount //= 10
-    for i in l:
-        c += 1
-        if c == 3:
-            s += f'{i} '
-            c = 0
-        else:
-            s += f'{i}'
-    s = s[::-1]
-    s = s + ' руб.'
-    return s
-'''
 
 #для процентов
 def percent_text(value):
